@@ -95,8 +95,8 @@ export const ContactForm = () => {
                   </div>
                   <div>
                     <h3 className="font-semibold text-secondary mb-1">Phone</h3>
-                    <a href="tel:+919037644041" className="text-slate-600 hover:text-primary transition-colors">
-                      +91 9037644041
+                    <a href="tel:+917306444041" className="text-slate-600 hover:text-primary transition-colors">
+                      +91 7306444041
                     </a>
                   </div>
                 </div>
