@@ -85,8 +85,30 @@ export const ContactForm = () => {
                   </div>
                   <div>
                     <h3 className="font-semibold text-secondary mb-1">Address</h3>
-                    <p className="text-slate-600">Fresh N Dry Products<br />Muringoor, Chalakudy, Kerala, India</p>
+                    <a
+                      href="https://www.google.com/maps/place/10%C2%B020'39.6%22N+76%C2%B019'41.2%22E/@10.344332,76.328096,17z/data=!3m1!4b1!4m4!3m3!8m2!3d10.344332!4d76.328096?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-slate-600 hover:text-primary transition-colors"
+                    >
+                      Fresh N Dry Products<br />
+                      Building No.10/373A<br />
+                      Perama South<br />
+                      Perambra - 680689<br />
+                      Thrissur District
+                    </a>
                   </div>
+                </div>
+
+                <div className="rounded-xl overflow-hidden shadow-sm bg-white">
+                  <iframe
+                    title="Fresh N Dry Products location"
+                    src="https://maps.google.com/maps?q=10.344332,76.328096&z=17&output=embed"
+                    className="w-full h-64 border-0"
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    allowFullScreen
+                  />
                 </div>
 
                 <div className="flex items-start gap-4 p-4 bg-white rounded-xl shadow-sm">

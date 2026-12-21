@@ -39,7 +39,18 @@ export const Footer = () => {
             <ul className="space-y-4 text-slate-400 text-sm">
               <li className="flex items-start gap-3">
                 <MapPin size={18} className="text-primary shrink-0" />
-                <span>Fresh N Dry Products<br />Muringoor, Chalakudy, Kerala, India</span>
+                <a
+                  href="https://www.google.com/maps/place/10%C2%B020'39.6%22N+76%C2%B019'41.2%22E/@10.344332,76.328096,17z/data=!3m1!4b1!4m4!3m3!8m2!3d10.344332!4d76.328096?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white transition-colors"
+                >
+                  Fresh N Dry Products<br />
+                  Building No.10/373A<br />
+                  Perama South<br />
+                  Perambra - 680689<br />
+                  Thrissur District
+                </a>
               </li>
               <li className="flex items-center gap-3">
                 <Phone size={18} className="text-primary shrink-0" />
