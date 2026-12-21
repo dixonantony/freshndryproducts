@@ -14,7 +14,7 @@ export const Hero = () => {
           className="grid md:grid-cols-[0.85fr_1.15fr] gap-10 md:gap-12 items-center"
         >
           <div className="max-w-2xl">
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-primary mb-4">Freeze-dried fruit & snacks · Muringoor, Kerala</p>
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-primary mb-4">Freeze-dried fruit & snacks · Perambra, Chalakudy, Kerala</p>
             <h1 className="text-4xl sm:text-5xl md:text-[44px] lg:text-[53px] font-black leading-[0.98] text-secondary mb-4">Fruit, made<br /><span className="text-primary">light and crispy.</span></h1>
             <p className="text-base md:text-lg text-slate-600 leading-relaxed mb-6 max-w-xl">
               Freeze-drying removes water from food through sublimation, a process where food is first frozen and the ice turns directly into vapour without melting. This creates a light, crispy texture while helping preserve nutrients and natural flavours. Enjoy your favourite fruits and snacks in a whole new way!

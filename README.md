@@ -1,6 +1,6 @@
 # Fresh N Dry Products
 
-Product website for Fresh N Dry Products, a freeze-dried food maker based in Muringoor, Chalakudy, Kerala, India.
+Product website for Fresh N Dry Products, a freeze-dried food maker based in Perambra, Chalakudy, Kerala, India.
 
 ## Run locally
 

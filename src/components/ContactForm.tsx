@@ -93,9 +93,9 @@ export const ContactForm = () => {
                     >
                       Fresh N Dry Products<br />
                       Building No.10/373A<br />
-                      Perama South<br />
+                      Perambra South<br />
                       Perambra - 680689<br />
-                      Thrissur District
+                      Chalakudy, Thrissur, Kerala
                     </a>
                   </div>
                 </div>
