@@ -29,7 +29,7 @@ export const PRODUCTS: Product[] = [
     price: 0,
     weight: 'Pack size on request',
     category: 'fruits',
-    image: '/images/jackfruit.png',
+    image: '/images/jackFruit.png',
   },
   {
     id: 'mango',
